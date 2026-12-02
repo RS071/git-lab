@@ -1,3 +1,1 @@
-Learning Git version control in IT385
-Git helps track changes to files.
-This change was made on the feature branch.
+Version from conflict branch
