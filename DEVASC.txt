@@ -1,1 +1,2 @@
 Learning Git version control in IT385
+Git helps track changes to files.
